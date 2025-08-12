@@ -16,6 +16,7 @@ The following extra features are supported,
 - Custom album cover
 - Inline text label
 - Inline map
+- JPEG XL images
 
 ## Server side album
 This is the server side album supported since Nextcloud 25. Since this is a feature implemented officially by the server, you can access it via the web interface and potentially other 3rd-party clients.
