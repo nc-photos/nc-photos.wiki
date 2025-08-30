@@ -1,4 +1,4 @@
-JPEG XL(JXL) is a royalty free modern image format with state of the art compression ratio.
+JPEG XL(JXL) is a royalty free modern image format with state of the art compression techniques.
 
 Right now, as of Aug 2025, JXL is not supported in Nextcloud. It's not supported either in Google's ecosystem (e.g., Android, Chrome, etc) due to Google's push for its own inferior AVIF format. JXL support in this app is thus provided solely on the client side. Because of this, a number of features are not supported.
 
