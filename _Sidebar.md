@@ -1,4 +1,5 @@
 Help
+- [JPEG XL support](https://github.com/nc-photos/nc-photos/wiki/JPEG-XL-support)
 - [Differences between collections](https://github.com/nc-photos/nc-photos/wiki/Differences-between-collections)
 
 Troubleshooting
