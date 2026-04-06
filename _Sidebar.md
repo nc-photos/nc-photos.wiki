@@ -16,3 +16,4 @@ Troubleshooting
 **Development**
 - [Contributors](https://github.com/nc-photos/nc-photos/wiki/Contributors)
 - [Localization](https://github.com/nc-photos/nc-photos/wiki/Localization)
+- [Build instructions](https://github.com/nc-photos/nc-photos/wiki/Build)
