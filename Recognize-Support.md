@@ -1,5 +1,7 @@
 Since Nextcloud 33, Recognize required all clients to provide a valid API key. To obtain the API key, a server-side app is required.
 
+**nc-photos 88.0 is required to support Recognize on Nextcloud 33**
+
 ## Install via Nextcloud app store
 Currently you have to install the server app manually. Later on I will put it on the Nextcloud app store.
 
