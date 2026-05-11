@@ -10,6 +10,8 @@ Releases are tagged in the tree as X.Y (e.g., 66.1). Generally speaking, these t
 The latest Flutter release may not always work, the following table lists the release we used to build the app and is thus guaranteed to work.
 | App | Flutter |
 | ------ | ------ |
+| 89.0 | 3.38 |
+| 87.0 | 3.35 |
 | 77.0 | 3.29 |
 | 76.0 | 3.24 |
 | 69.0 | 3.22 |
