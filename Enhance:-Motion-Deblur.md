@@ -1,4 +1,4 @@
-Reduce motion blur caused by camera shake
+Reduce image blur caused by camera shake
 
 Max input resolution: 2048x2048
 
