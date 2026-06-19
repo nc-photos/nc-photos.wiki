@@ -1,5 +1,7 @@
 Automatically retouch a photo
 
+Max input resolution: 2048x2048
+
 # Example
 <img width="300" alt="lucia-macedo-8nvU_DXvkB0-unsplash" src="https://github.com/user-attachments/assets/f6910fbe-8062-450c-a79c-fdbaa9ca32ff" />
 
