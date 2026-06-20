@@ -5,6 +5,7 @@ Help
 - [JPEG XL support](https://github.com/nc-photos/nc-photos/wiki/JPEG-XL-support)
 - [Differences between collections](https://github.com/nc-photos/nc-photos/wiki/Differences-between-collections)
 - [Group your photos by people](https://github.com/nc-photos/nc-photos/wiki/People)
+- [Enhance your photos](https://github.com/nc-photos/nc-photos/wiki/Enhance)
 - [Edit your photos](https://github.com/nc-photos/nc-photos/wiki/Edit-photos)
 - [Share an album with other users](https://github.com/nc-photos/nc-photos/wiki/Shared-Album)
 
