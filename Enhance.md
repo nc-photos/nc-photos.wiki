@@ -10,4 +10,4 @@ High resolution image requires significantly more time and memory to process. As
 ## Algorithms
 - [Derain](https://github.com/nc-photos/nc-photos/wiki/Enhance:-Derain)
 - [Retouch](https://github.com/nc-photos/nc-photos/wiki/Enhance:-Retouch)
-- [Super Resolution](github.com/nc-photos/nc-photos/wiki/Enhance:-Super-Resolution)
+- [Super Resolution](https://github.com/nc-photos/nc-photos/wiki/Enhance:-Super-Resolution)
