@@ -8,6 +8,7 @@ Your photos are processed in a background worker and the app will notify you whe
 High resolution image requires significantly more time and memory to process. As such, the app may downscale the input image. Please check the pages below for more details.
 
 ## Algorithms
+- [Color Pop](https://github.com/nc-photos/nc-photos/wiki/Enhance:-Color-Pop)
 - [Derain](https://github.com/nc-photos/nc-photos/wiki/Enhance:-Derain)
 - [Low Light Enhancement](https://github.com/nc-photos/nc-photos/wiki/Enhance:-Low-Light-Enhancement)
 - [Portrait Blur](https://github.com/nc-photos/nc-photos/wiki/Enhance:-Portrait-Blur)
