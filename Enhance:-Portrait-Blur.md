@@ -1,5 +1,7 @@
 Blur the background of an image.
 
+Max input resolution: 2048x2048
+
 # Example
 <img width="300" src="https://github.com/user-attachments/assets/fbef82e9-cbf7-4bdd-bf7c-c42ef22be9ed" />
 
