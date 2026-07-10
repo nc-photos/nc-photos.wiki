@@ -1,5 +1,7 @@
 Desaturate the background of an image.
 
+Max input resolution: 2048x2048
+
 # Example
 <img width="300" alt="colorpop0" src="https://github.com/user-attachments/assets/fcf81f42-1ce7-49ce-8e20-c4d9b9768ec3" />
 
